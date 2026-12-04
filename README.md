@@ -62,3 +62,4 @@ Enter the password (which you have just cracked):
 Your PDF file will open.
 <img width="810" height="551" alt="image" src="https://github.com/user-attachments/assets/9c2632fd-cab3-41a4-ae52-2d2a7dd05ad7" />
 Encryption is a two-way function; what is encrypted can be decrypted with the proper key. Hashing, however, is a one-way function that scrambles plain text to produce a unique message digest
+end
